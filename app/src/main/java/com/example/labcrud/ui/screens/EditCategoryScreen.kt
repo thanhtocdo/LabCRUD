@@ -19,6 +19,8 @@ import androidx.compose.ui.unit.dp
 import com.example.labcrud.R
 import com.example.labcrud.model.Category
 import com.example.labcrud.viewmodel.CategoryViewModel
+import com.example.labcrud.ui.theme.statusActiveColor
+import com.example.labcrud.ui.theme.statusInactiveColor
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -179,7 +181,6 @@ fun EditCategoryScreen(
         errorMessage?.let { message ->
             Snackbar(
                 modifier = Modifier
-                    .align(Alignment.BottomCenter)
                     .padding(16.dp),
                 action = {
                     TextButton(onClick = { viewModel.clearError() }) {
@@ -195,7 +196,6 @@ fun EditCategoryScreen(
         successMessage?.let { message ->
             Snackbar(
                 modifier = Modifier
-                    .align(Alignment.BottomCenter)
                     .padding(16.dp),
                 action = {
                     TextButton(onClick = { viewModel.clearSuccess() }) {

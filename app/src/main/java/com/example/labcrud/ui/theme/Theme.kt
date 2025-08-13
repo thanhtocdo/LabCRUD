@@ -10,6 +10,8 @@ import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.graphics.Color
+import androidx.compose.material3.ColorScheme
 
 private val DarkColorScheme = darkColorScheme(
     primary = Primary,
@@ -88,3 +90,15 @@ fun LabCRUDTheme(
         content = content
     )
 }
+
+val ColorScheme.accent: Color
+    get() = Accent
+
+val ColorScheme.onAccent: Color
+    get() = Color.White
+
+val ColorScheme.statusActiveColor: Color
+    get() = StatusActiveColor
+
+val ColorScheme.statusInactiveColor: Color
+    get() = StatusInactiveColor
