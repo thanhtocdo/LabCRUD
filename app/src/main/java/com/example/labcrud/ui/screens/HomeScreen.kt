@@ -28,6 +28,11 @@ import coil.request.ImageRequest
 import com.example.labcrud.R
 import com.example.labcrud.model.Category
 import com.example.labcrud.viewmodel.CategoryViewModel
+import com.example.labcrud.ui.components.AddEditCategoryDialog
+import com.example.labcrud.ui.theme.accent
+import com.example.labcrud.ui.theme.onAccent
+import com.example.labcrud.ui.theme.statusActiveColor
+import com.example.labcrud.ui.theme.statusInactiveColor
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

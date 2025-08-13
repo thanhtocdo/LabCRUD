@@ -13,6 +13,8 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import com.example.labcrud.R
 import com.example.labcrud.model.Category
+import com.example.labcrud.ui.theme.statusActiveColor
+import com.example.labcrud.ui.theme.statusInactiveColor
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
