@@ -28,6 +28,7 @@ import coil.request.ImageRequest
 import com.example.labcrud.R
 import com.example.labcrud.model.Category
 import com.example.labcrud.viewmodel.CategoryViewModel
+import com.example.labcrud.ui.components.AddEditCategoryDialog
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -72,8 +73,8 @@ fun HomeScreen(
         floatingActionButton = {
             FloatingActionButton(
                 onClick = { showAddDialog = true },
-                containerColor = MaterialTheme.colorScheme.accent,
-                contentColor = MaterialTheme.colorScheme.onAccent
+                containerColor = MaterialTheme.colorScheme.secondary,
+                contentColor = MaterialTheme.colorScheme.onSecondary
             ) {
                 Icon(Icons.Default.Add, contentDescription = "Thêm thể loại")
             }
@@ -240,9 +241,9 @@ fun CategoryCard(
                         imageVector = if (category.isActive) Icons.Default.CheckCircle else Icons.Default.Cancel,
                         contentDescription = null,
                         tint = if (category.isActive) 
-                            MaterialTheme.colorScheme.statusActiveColor 
+                            com.example.labcrud.ui.theme.StatusActiveColor 
                         else 
-                            MaterialTheme.colorScheme.statusInactiveColor,
+                            com.example.labcrud.ui.theme.StatusInactiveColor,
                         modifier = Modifier.size(16.dp)
                     )
                     
@@ -255,9 +256,9 @@ fun CategoryCard(
                             stringResource(R.string.status_inactive),
                         fontSize = 12.sp,
                         color = if (category.isActive) 
-                            MaterialTheme.colorScheme.statusActiveColor 
+                            com.example.labcrud.ui.theme.StatusActiveColor 
                         else 
-                            MaterialTheme.colorScheme.statusInactiveColor
+                            com.example.labcrud.ui.theme.StatusInactiveColor
                     )
                 }
             }

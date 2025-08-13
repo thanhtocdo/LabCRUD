@@ -84,7 +84,7 @@ fun AddEditCategoryDialog(
                     Text(
                         text = if (isActive) stringResource(R.string.status_active) else stringResource(R.string.status_inactive),
                         style = MaterialTheme.typography.bodyMedium,
-                        color = if (isActive) MaterialTheme.colorScheme.statusActiveColor else MaterialTheme.colorScheme.statusInactiveColor
+                        color = if (isActive) com.example.labcrud.ui.theme.StatusActiveColor else com.example.labcrud.ui.theme.StatusInactiveColor
                     )
                 }
             }
