@@ -85,14 +85,18 @@ fun EditCategoryScreen(
             )
         }
     ) { paddingValues ->
-        Column(
+        Box(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(paddingValues)
                 .background(MaterialTheme.colorScheme.background)
-                .verticalScroll(rememberScrollState()),
-            horizontalAlignment = Alignment.CenterHorizontally
         ) {
+            Column(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .verticalScroll(rememberScrollState()),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
             // Form content
             Column(
                 modifier = Modifier
@@ -167,7 +171,7 @@ fun EditCategoryScreen(
                             Text(
                                 text = if (isActive) stringResource(R.string.status_active) else stringResource(R.string.status_inactive),
                                 style = MaterialTheme.typography.bodyLarge,
-                                color = if (isActive) MaterialTheme.colorScheme.statusActiveColor else MaterialTheme.colorScheme.statusInactiveColor
+                                color = if (isActive) com.example.labcrud.ui.theme.StatusActiveColor else com.example.labcrud.ui.theme.StatusInactiveColor
                             )
                         }
                     }
